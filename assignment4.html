@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a> <a href="#">About</a>
+        <a href="#">Contact Us</a>
+    </nav>
+    <div class="container">
+        <h1>Welcome to Student Page</h1>
+        <img src="blackgoose.png" alt="Student Image">
+        <table>
+            <tr>
+                <th>Student Name</th> <th>Student Class</th>
+                <th>Student Grade</th>
+            </tr>
+            <tr>
+                <td>John Doe</td><td>Web Design</td><td>A</td>
+            </tr>
+            <tr>
+                <td>Jane Smith</td><td>Mathematics</td> <td>B</td>
+            </tr>
+            <tr>
+                <td>Bob Johnson</td><td>Science</td><td>A</td> 
+            </tr>
+        </table>
+    </div>
+    <iframe
+    src="https://www.wikipedia.org"
+    width="600"
+    height="400">
+</iframe>
+<form action="https://www.google.com/search" method="get">
+  Name: <input type="text" name="username" value="Enter your name"><br><br>
+  <input type="reset"><br><br>
+  <input type="submit" value="Send Form"><br><br>
+  <label for="passw">Password:</label>
+  <input type="password" id="passw" name="password" maxlength="20"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+  <label for="search">Search:</label>
+  <input type="search" id="search" name="search"><br><br>
+  <p>Education completed: <input type="text" list="edulevel" name="education">
+<datalist id="edulevel">
+  <option value="High School">
+  <option value="Bachelors Degree">
+  <option value="Masters Degree">
+  <option value="PhD">
+</datalist><br><br>
+<select name="icecream" size="7" multiple>
+  <optgroup label="traditional">
+  <option>vanilla</option>
+  <option>chocolate</option>
+  </optgroup>
+  <optgroup label="fancy">
+    <option>Super praline</option>
+    <option>Nut surprise</option>
+    <option>Candy corn</option>
+  </optgroup>
+</select>
+</form>
+<form onsubmit="openWebsite(event)">
+    <label for="website">Website:</label>
+    <input type="url" id="website" required>
+    <input type="submit" value="Go">
+</form>
+
+<script>
+function openWebsite(event) {
+    event.preventDefault();
+
+    let url = document.getElementById("website").value;
+    window.open(url, "_blank");
+}
+</script>
+</body>
+</html>
